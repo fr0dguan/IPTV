@@ -1,0 +1,15 @@
+appname = laniptv
+version = 1.5.2
+display_name = 云台 IPTV
+desc = 家庭局域网频道管理。定时获取央视、卫视、港澳台直播候选，检测线路、查看节目单并导出飞牛影视可用的 M3U 或 TXT。仅供可信内网和有权收看的频道使用。
+platform = x86
+source = thirdparty
+maintainer = LanIPTV
+distributor = LanIPTV
+desktop_uidir = ui
+desktop_applaunchname = laniptv.Application
+ctl_stop = true
+service_port = 18787
+checkport = true
+disable_authorization_path = true
+changelog = 移除自动换线，频道库统一按排名输出同名多线路。支持 NAS 代理与播放器直连，播放监控仅记录 NAS 代理观看。升级后请刷新订阅或重新下载清单。

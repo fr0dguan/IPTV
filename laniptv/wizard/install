@@ -1,0 +1,1 @@
+[{"stepTitle":"管理后台","items":[{"type":"tips","helpText":"仅在可信家庭局域网运行。请勿将 18787 端口转发到公网。安装后自动获取第三方公开频道清单并抽样检测，会产生网络流量。请仅使用有权收看的频道。"},{"type":"password","field":"wizard_admin_password","label":"设置独立的后台密码，建议 12–32 位","rules":[{"required":true,"message":"请设置管理密码"},{"pattern":"^.{8,32}$","message":"请输入 8–32 位密码"}]}]}]

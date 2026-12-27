@@ -1,0 +1,43 @@
+#!/bin/bash
+set -u
+umask 077
+: "${TRIM_APPDEST:?}" "${TRIM_PKGVAR:?}"
+pidfile="$TRIM_PKGVAR/laniptv.pid"
+bin="$TRIM_APPDEST/server/laniptv"
+log="$TRIM_PKGVAR/laniptv.log"
+unset wizard_admin_password
+running() {
+    [ -r "$pidfile" ] || return 1
+    read -r pid < "$pidfile" || return 1
+    [[ "$pid" =~ ^[1-9][0-9]+$ ]] || return 1
+    kill -0 "$pid" 2>/dev/null || return 1
+    if [ -d "/proc/$pid" ]; then
+        [ "$(readlink "/proc/$pid/exe")" = "$(readlink -f "$bin")" ] || return 1
+    fi
+    return 0
+}
+case "${1:-}" in
+    start)
+        if running; then exit 0; fi
+        cd "$TRIM_APPDEST" || exit 1
+        if [ -f "$log" ]; then mv -f "$log" "$log.previous"; fi
+        nohup "$bin" -data "$TRIM_PKGVAR" -port 18787 >>"$log" 2>&1 </dev/null &
+        echo "$!" > "$pidfile"
+        sleep 1
+        if ! running; then
+            tail -n 3 "$log" > "${TRIM_TEMP_LOGFILE:-/dev/stderr}"
+            exit 1
+        fi
+        ;;
+    status) if running; then exit 0; else exit 3; fi ;;
+    stop)
+        if running; then
+            kill -TERM "$pid" 2>/dev/null || true
+            for i in {1..12}; do running || break; sleep 0.5; done
+            if running; then exit 1; fi
+        fi
+        : > "$pidfile"
+        ;;
+    *) exit 1 ;;
+esac
+exit 0

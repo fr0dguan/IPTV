@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>云台 IPTV · 登录页预览</title><style>*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--ink:#182d41;--sub:#677d90;--line:#e1e8ee;--accent:#007f70;--pale:#e4f6f1;--soft:#f4f7fa;--muted:#8493a5;--side:218px}
+body{margin:0;background:var(--soft);color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select,input:not([type=checkbox]),textarea{border:1px solid #dce3e9;border-radius:8px;padding:8px 13px;background:white;min-height:38px}
+button,select,input[type=checkbox]{cursor:pointer}button{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;font-weight:500;line-height:1.25;transition:background .12s}
+button:hover{background:#f3f8f8;border-color:#b2d8d2}button:disabled{opacity:.42;cursor:default}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid #5dbdb1;outline-offset:2px}
+input[type=checkbox]{width:16px;height:16px;accent-color:var(--accent);vertical-align:middle;margin:0}
+input::placeholder{color:#93a0ae}
+button.primary{color:white;background:var(--accent);border-color:var(--accent)}button.primary:hover{background:#006f63}
+h1,h2,h3,p{margin:0}h1{font-size:26px;font-weight:630;letter-spacing:-.4px}h2{font-size:18px}h3{font-size:15px}p,small{color:var(--sub)}small{font-size:12px}a{color:var(--accent)}svg,i{display:inline-block;width:17px;height:17px;flex-shrink:0;vertical-align:middle}
+#login{min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 22% 12%,#d0f1ea,transparent 52%),linear-gradient(145deg,#f5fafa,#e3edf5)}
+#auth{width:min(390px,92vw);padding:38px min(38px,8vw) 10px;border-radius:20px;background:white;box-shadow:0 16px 80px #144d601a}
+#auth img{display:block;margin-inline:auto}
+#auth h1,#auth h1+p{text-align:center}
+#auth h1{margin-top:20px;line-height:1.35}
+#auth p{margin-top:6px}
+#auth label{display:block;margin:26px 0 8px}
+#auth input,#auth button{display:block;width:100%;height:44px}
+#auth input:focus{outline:2px solid var(--accent);outline-offset:-2px}
+#auth button{margin-top:20px}
+#auth #err{margin-top:8px;min-height:20px;line-height:20px;color:#b53a32;font-size:13px;overflow-wrap:anywhere}
+</style></head><body>
+<section id="login"><form id="auth" onsubmit="event.preventDefault();document.getElementById('err').textContent='本地预览，未连接后台'"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJhIiB4Mj0iLjgiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMzBkZGJiIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDE4Mzc5Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9InVybCgjYSkiLz48cGF0aCBkPSJNMjMgNDZIMTdRMTEgNDYgMTEgNDBWMjJRMTEgMTYgMTcgMTZINDdRNTMgMTYgNTMgMjJWNDBRNTMgNDYgNDcgNDZINDEiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iNC4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTI3IDI2UTI3IDI0IDI5IDI1TDQwIDMxUTQyIDMyIDQwIDMzTDI5IDM5UTI3IDQwIDI3IDM4WiIvPjxyZWN0IHg9IjIyIiB5PSI1MSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjMuNSIgZmlsbD0id2hpdGUiIHJ4PSIxLjc1Ii8+PC9zdmc+Cg==" width="60" alt=""><h1>云台 IPTV</h1><p>家庭电视管理后台 · <span id="version">v1.4.0</span></p><label for="pass">管理密码</label><input type="password" id="pass" placeholder="输入安装时设置的密码" autocomplete="current-password" required><button class="primary">登录</button><p id="err"></p></form></section>
+</body></html>

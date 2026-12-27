@@ -1,0 +1,2309 @@
+{
+ "Channels": [
+  {
+   "ID": "cctv1",
+   "Name": "CCTV-1 综合",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV1",
+    "CCTV1综合",
+    "央视1套",
+    "央视综合",
+    "CCTV1.cn"
+   ]
+  },
+  {
+   "ID": "cctv2",
+   "Name": "CCTV-2 财经",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV2",
+    "CCTV2财经",
+    "央视2套",
+    "央视财经",
+    "CCTV2.cn"
+   ]
+  },
+  {
+   "ID": "cctv3",
+   "Name": "CCTV-3 综艺",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV3",
+    "CCTV3综艺",
+    "央视3套",
+    "央视综艺",
+    "CCTV3.cn"
+   ]
+  },
+  {
+   "ID": "cctv4",
+   "Name": "CCTV-4 中文国际",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV4",
+    "CCTV4中文国际",
+    "央视4套",
+    "央视中文国际",
+    "CCTV4.cn",
+    "CCTV4亚洲",
+    "CCTV4中文国际亚洲",
+    "CCTV4亚洲版"
+   ]
+  },
+  {
+   "ID": "cctv5",
+   "Name": "CCTV-5 体育",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV5",
+    "CCTV5体育",
+    "央视5套",
+    "央视体育",
+    "CCTV5.cn"
+   ]
+  },
+  {
+   "ID": "cctv5plus",
+   "Name": "CCTV-5+ 体育赛事",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV5+",
+    "CCTV5PLUS",
+    "CCTV5赛事",
+    "央视体育赛事",
+    "CCTV5Plus.cn",
+    "CCTV5+体育"
+   ]
+  },
+  {
+   "ID": "cctv6",
+   "Name": "CCTV-6 电影",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV6",
+    "CCTV6电影",
+    "央视6套",
+    "央视电影",
+    "CCTV6.cn"
+   ]
+  },
+  {
+   "ID": "cctv7",
+   "Name": "CCTV-7 国防军事",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV7",
+    "CCTV7国防军事",
+    "央视7套",
+    "央视国防军事",
+    "CCTV7.cn",
+    "CCTV7军事农业",
+    "CCTV7军事"
+   ]
+  },
+  {
+   "ID": "cctv8",
+   "Name": "CCTV-8 电视剧",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV8",
+    "CCTV8电视剧",
+    "央视8套",
+    "央视电视剧",
+    "CCTV8.cn"
+   ]
+  },
+  {
+   "ID": "cctv9",
+   "Name": "CCTV-9 纪录",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV9",
+    "CCTV9纪录",
+    "央视9套",
+    "央视纪录",
+    "CCTV9.cn",
+    "CCTV9记录"
+   ]
+  },
+  {
+   "ID": "cctv10",
+   "Name": "CCTV-10 科教",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV10",
+    "CCTV10科教",
+    "央视10套",
+    "央视科教",
+    "CCTV10.cn"
+   ]
+  },
+  {
+   "ID": "cctv11",
+   "Name": "CCTV-11 戏曲",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV11",
+    "CCTV11戏曲",
+    "央视11套",
+    "央视戏曲",
+    "CCTV11.cn"
+   ]
+  },
+  {
+   "ID": "cctv12",
+   "Name": "CCTV-12 社会与法",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV12",
+    "CCTV12社会与法",
+    "央视12套",
+    "央视社会与法",
+    "CCTV12.cn",
+    "CCTV12社会法"
+   ]
+  },
+  {
+   "ID": "cctv13",
+   "Name": "CCTV-13 新闻",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV13",
+    "CCTV13新闻",
+    "央视13套",
+    "央视新闻",
+    "CCTV13.cn"
+   ]
+  },
+  {
+   "ID": "cctv14",
+   "Name": "CCTV-14 少儿",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV14",
+    "CCTV14少儿",
+    "央视14套",
+    "央视少儿",
+    "CCTV14.cn"
+   ]
+  },
+  {
+   "ID": "cctv15",
+   "Name": "CCTV-15 音乐",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV15",
+    "CCTV15音乐",
+    "央视15套",
+    "央视音乐",
+    "CCTV15.cn"
+   ]
+  },
+  {
+   "ID": "cctv16",
+   "Name": "CCTV-16 奥林匹克",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV16",
+    "CCTV16奥林匹克",
+    "央视16套",
+    "央视奥林匹克",
+    "CCTV16.cn",
+    "CCTV16奥运"
+   ]
+  },
+  {
+   "ID": "cctv17",
+   "Name": "CCTV-17 农业农村",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV17",
+    "CCTV17农业农村",
+    "央视17套",
+    "央视农业农村",
+    "CCTV17.cn"
+   ]
+  },
+  {
+   "ID": "more00",
+   "Name": "CCTV4K",
+   "Group": "央视",
+   "Aliases": [
+    "CCTVCCTV4K",
+    "央视CCTV4K",
+    "CCTV4K版",
+    "CCTV4K频道",
+    "CCTV4K超高清"
+   ]
+  },
+  {
+   "ID": "more01",
+   "Name": "CCTV8K",
+   "Group": "央视",
+   "Aliases": [
+    "CCTVCCTV8K",
+    "央视CCTV8K",
+    "CCTV8K版",
+    "CCTV8K频道"
+   ]
+  },
+  {
+   "ID": "more02",
+   "Name": "CCTV4欧洲",
+   "Group": "央视",
+   "Aliases": [
+    "CCTVCCTV4欧洲",
+    "央视CCTV4欧洲",
+    "CCTV4欧洲版",
+    "CCTV4欧洲频道",
+    "CCTV4中文国际欧洲",
+    "CCTV4EUROPE"
+   ]
+  },
+  {
+   "ID": "more03",
+   "Name": "CCTV4美洲",
+   "Group": "央视",
+   "Aliases": [
+    "CCTVCCTV4美洲",
+    "央视CCTV4美洲",
+    "CCTV4美洲版",
+    "CCTV4美洲频道",
+    "CCTV4中文国际美洲",
+    "CCTV4AMERICA"
+   ]
+  },
+  {
+   "ID": "more04",
+   "Name": "央视台球",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV央视台球",
+    "央视央视台球",
+    "央视台球版",
+    "央视台球频道"
+   ]
+  },
+  {
+   "ID": "more05",
+   "Name": "央视文化精品",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV央视文化精品",
+    "央视央视文化精品",
+    "央视文化精品版",
+    "央视文化精品频道"
+   ]
+  },
+  {
+   "ID": "more06",
+   "Name": "世界地理",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV世界地理",
+    "央视世界地理",
+    "世界地理版",
+    "世界地理频道"
+   ]
+  },
+  {
+   "ID": "more07",
+   "Name": "兵器科技",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV兵器科技",
+    "央视兵器科技",
+    "兵器科技版",
+    "兵器科技频道"
+   ]
+  },
+  {
+   "ID": "more08",
+   "Name": "风云音乐",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV风云音乐",
+    "央视风云音乐",
+    "风云音乐版",
+    "风云音乐频道"
+   ]
+  },
+  {
+   "ID": "more09",
+   "Name": "风云足球",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV风云足球",
+    "央视风云足球",
+    "风云足球版",
+    "风云足球频道"
+   ]
+  },
+  {
+   "ID": "more10",
+   "Name": "风云剧场",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV风云剧场",
+    "央视风云剧场",
+    "风云剧场版",
+    "风云剧场频道"
+   ]
+  },
+  {
+   "ID": "more11",
+   "Name": "电视指南",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV电视指南",
+    "央视电视指南",
+    "电视指南版",
+    "电视指南频道"
+   ]
+  },
+  {
+   "ID": "more12",
+   "Name": "高尔夫网球",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV高尔夫网球",
+    "央视高尔夫网球",
+    "高尔夫网球版",
+    "高尔夫网球频道"
+   ]
+  },
+  {
+   "ID": "more13",
+   "Name": "怀旧剧场",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV怀旧剧场",
+    "央视怀旧剧场",
+    "怀旧剧场版",
+    "怀旧剧场频道"
+   ]
+  },
+  {
+   "ID": "more14",
+   "Name": "第一剧场",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV第一剧场",
+    "央视第一剧场",
+    "第一剧场版",
+    "第一剧场频道"
+   ]
+  },
+  {
+   "ID": "more15",
+   "Name": "女性时尚",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV女性时尚",
+    "央视女性时尚",
+    "女性时尚版",
+    "女性时尚频道"
+   ]
+  },
+  {
+   "ID": "more16",
+   "Name": "卫生健康",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV卫生健康",
+    "央视卫生健康",
+    "卫生健康版",
+    "卫生健康频道"
+   ]
+  },
+  {
+   "ID": "more17",
+   "Name": "老故事",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV老故事",
+    "央视老故事",
+    "老故事版",
+    "老故事频道"
+   ]
+  },
+  {
+   "ID": "more18",
+   "Name": "发现之旅",
+   "Group": "央视",
+   "Aliases": [
+    "CCTV发现之旅",
+    "央视发现之旅",
+    "发现之旅版",
+    "发现之旅频道"
+   ]
+  },
+  {
+   "ID": "more19",
+   "Name": "CGTN",
+   "Group": "央视",
+   "Aliases": [
+    "CCTVCGTN",
+    "央视CGTN",
+    "CGTN版",
+    "CGTN频道",
+    "CGTN英语",
+    "CGTN英语新闻"
+   ]
+  },
+  {
+   "ID": "more20",
+   "Name": "CGTN纪录",
+   "Group": "央视",
+   "Aliases": [
+    "CCTVCGTN纪录",
+    "央视CGTN纪录",
+    "CGTN纪录版",
+    "CGTN纪录频道",
+    "CGTNDocumentary",
+    "CGTN记录"
+   ]
+  },
+  {
+   "ID": "more21",
+   "Name": "CGTN法语",
+   "Group": "央视",
+   "Aliases": [
+    "CCTVCGTN法语",
+    "央视CGTN法语",
+    "CGTN法语版",
+    "CGTN法语频道"
+   ]
+  },
+  {
+   "ID": "more22",
+   "Name": "CGTN西语",
+   "Group": "央视",
+   "Aliases": [
+    "CCTVCGTN西语",
+    "央视CGTN西语",
+    "CGTN西语版",
+    "CGTN西语频道"
+   ]
+  },
+  {
+   "ID": "more23",
+   "Name": "CGTN俄语",
+   "Group": "央视",
+   "Aliases": [
+    "CCTVCGTN俄语",
+    "央视CGTN俄语",
+    "CGTN俄语版",
+    "CGTN俄语频道"
+   ]
+  },
+  {
+   "ID": "more24",
+   "Name": "CGTN阿语",
+   "Group": "央视",
+   "Aliases": [
+    "CCTVCGTN阿语",
+    "央视CGTN阿语",
+    "CGTN阿语版",
+    "CGTN阿语频道"
+   ]
+  },
+  {
+   "ID": "ws01",
+   "Name": "北京卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "BTV北京",
+    "北京卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws02",
+   "Name": "东方卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "上海卫视",
+    "东方卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws03",
+   "Name": "湖南卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "湖南卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws04",
+   "Name": "浙江卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "浙江卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws05",
+   "Name": "江苏卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "江苏卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws06",
+   "Name": "广东卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "广东卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws07",
+   "Name": "深圳卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "深圳卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws08",
+   "Name": "安徽卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "安徽卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws09",
+   "Name": "山东卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "山东卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws10",
+   "Name": "天津卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "天津卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws11",
+   "Name": "四川卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "四川卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws12",
+   "Name": "重庆卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "重庆卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws13",
+   "Name": "河南卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "河南卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws14",
+   "Name": "湖北卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "湖北卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws15",
+   "Name": "辽宁卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "辽宁卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws16",
+   "Name": "黑龙江卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "黑龙江卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws17",
+   "Name": "吉林卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "吉林卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws18",
+   "Name": "河北卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "河北卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws19",
+   "Name": "山西卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "山西卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws20",
+   "Name": "陕西卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "陕西卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws21",
+   "Name": "江西卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "江西卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws22",
+   "Name": "广西卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "广西卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws23",
+   "Name": "东南卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "福建卫视",
+    "东南卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws24",
+   "Name": "海南卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "旅游卫视",
+    "海南卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws25",
+   "Name": "云南卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "云南卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws26",
+   "Name": "贵州卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "贵州卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws27",
+   "Name": "甘肃卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "甘肃卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws28",
+   "Name": "青海卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "青海卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws29",
+   "Name": "宁夏卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "宁夏卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws30",
+   "Name": "内蒙古卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "内蒙卫视",
+    "内蒙古卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws31",
+   "Name": "新疆卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "新疆卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws32",
+   "Name": "西藏卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "西藏卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws33",
+   "Name": "兵团卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "新疆兵团卫视",
+    "兵团卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws34",
+   "Name": "大湾区卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "南方卫视",
+    "广东南方卫视",
+    "广东大湾区卫视",
+    "大湾区卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws35",
+   "Name": "厦门卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "厦门卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws36",
+   "Name": "三沙卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "三沙卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws37",
+   "Name": "海峡卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "海峡卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws38",
+   "Name": "农林卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "陕西农林卫视",
+    "农林频道",
+    "农林卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws40",
+   "Name": "康巴卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "康巴卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws41",
+   "Name": "安多卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "安多卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws42",
+   "Name": "延边卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "延边卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws43",
+   "Name": "内蒙古蒙语卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "蒙语卫视",
+    "内蒙古蒙语卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws44",
+   "Name": "西藏藏语卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "西藏藏语卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws45",
+   "Name": "新疆维语卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "新疆维语卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws46",
+   "Name": "新疆哈语卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "新疆哈语卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws47",
+   "Name": "山东教育卫视",
+   "Group": "卫视",
+   "Aliases": [
+    "山东教育卫视超高清"
+   ]
+  },
+  {
+   "ID": "ws48",
+   "Name": "卡酷少儿",
+   "Group": "卫视",
+   "Aliases": [
+    "北京卡酷少儿",
+    "卡酷动画"
+   ]
+  },
+  {
+   "ID": "ws49",
+   "Name": "金鹰卡通",
+   "Group": "卫视",
+   "Aliases": [
+    "金鹰卡通卫视"
+   ]
+  },
+  {
+   "ID": "ws50",
+   "Name": "哈哈炫动",
+   "Group": "卫视",
+   "Aliases": [
+    "哈哈炫动卫视"
+   ]
+  },
+  {
+   "ID": "ws51",
+   "Name": "嘉佳卡通",
+   "Group": "卫视",
+   "Aliases": [
+    "嘉佳卡通卫视"
+   ]
+  },
+  {
+   "ID": "ws52",
+   "Name": "优漫卡通",
+   "Group": "卫视",
+   "Aliases": [
+    "优漫卡通卫视"
+   ]
+  },
+  {
+   "ID": "ws53",
+   "Name": "CETV1",
+   "Group": "卫视",
+   "Aliases": [
+    "中国教育1台"
+   ]
+  },
+  {
+   "ID": "ws54",
+   "Name": "CETV2",
+   "Group": "卫视",
+   "Aliases": [
+    "中国教育2台"
+   ]
+  },
+  {
+   "ID": "ws55",
+   "Name": "CETV3",
+   "Group": "卫视",
+   "Aliases": [
+    "中国教育3台"
+   ]
+  },
+  {
+   "ID": "ws56",
+   "Name": "CETV4",
+   "Group": "卫视",
+   "Aliases": [
+    "中国教育4台"
+   ]
+  },
+  {
+   "ID": "jade",
+   "Name": "翡翠台",
+   "Group": "香港",
+   "Aliases": [
+    "TVB翡翠台",
+    "TVBJade",
+    "Jade",
+    "Jade.hk",
+    "无线翡翠台",
+    "TVB翡翠",
+    "香港翡翠台",
+    "翡翠台81"
+   ]
+  },
+  {
+   "ID": "hk01",
+   "Name": "TVB Plus",
+   "Group": "香港",
+   "Aliases": [
+    "TVB+",
+    "TVBPlus.hk"
+   ]
+  },
+  {
+   "ID": "hk02",
+   "Name": "无线新闻台",
+   "Group": "香港",
+   "Aliases": [
+    "无线新闻",
+    "TVB新闻",
+    "TVB新闻台",
+    "TVBNewsChannel",
+    "TVBNews",
+    "TVB无线新闻台"
+   ]
+  },
+  {
+   "ID": "hk03",
+   "Name": "明珠台",
+   "Group": "香港",
+   "Aliases": [
+    "TVB明珠台",
+    "TVBPearl",
+    "Pearl",
+    "Pearl.hk"
+   ]
+  },
+  {
+   "ID": "hk04",
+   "Name": "ViuTV",
+   "Group": "香港",
+   "Aliases": [
+    "ViuTV.hk",
+    "ViuTV99"
+   ]
+  },
+  {
+   "ID": "hk05",
+   "Name": "ViuTVsix",
+   "Group": "香港",
+   "Aliases": [
+    "ViuTV6",
+    "ViuTVsix.hk"
+   ]
+  },
+  {
+   "ID": "hk06",
+   "Name": "HOYTV",
+   "Group": "香港",
+   "Aliases": [
+    "HOYTV.hk",
+    "香港开电视"
+   ]
+  },
+  {
+   "ID": "hk07",
+   "Name": "HOY资讯台",
+   "Group": "香港",
+   "Aliases": [
+    "HOY资讯",
+    "HOYInfotainment.hk",
+    "有线新闻台"
+   ]
+  },
+  {
+   "ID": "hk08",
+   "Name": "HOY国际财经台",
+   "Group": "香港",
+   "Aliases": [
+    "HongKongInternationalBusinessChannel.hk",
+    "HOY76"
+   ]
+  },
+  {
+   "ID": "hk09",
+   "Name": "港台电视31",
+   "Group": "香港",
+   "Aliases": [
+    "RTHK31",
+    "RTHKTV31.hk"
+   ]
+  },
+  {
+   "ID": "hk10",
+   "Name": "港台电视32",
+   "Group": "香港",
+   "Aliases": [
+    "RTHK32",
+    "RTHKTV32.hk"
+   ]
+  },
+  {
+   "ID": "hk11",
+   "Name": "港台电视33",
+   "Group": "香港",
+   "Aliases": [
+    "RTHK33",
+    "RTHKTV33.hk"
+   ]
+  },
+  {
+   "ID": "hk12",
+   "Name": "港台电视34",
+   "Group": "香港",
+   "Aliases": [
+    "RTHK34",
+    "RTHKTV34.hk"
+   ]
+  },
+  {
+   "ID": "hk13",
+   "Name": "港台电视35",
+   "Group": "香港",
+   "Aliases": [
+    "RTHK35",
+    "RTHKTV35.hk"
+   ]
+  },
+  {
+   "ID": "hk14",
+   "Name": "港台电视36",
+   "Group": "香港",
+   "Aliases": [
+    "RTHK36",
+    "RTHKTV36"
+   ]
+  },
+  {
+   "ID": "hk15",
+   "Name": "Now新闻台",
+   "Group": "香港",
+   "Aliases": [
+    "Now新闻"
+   ]
+  },
+  {
+   "ID": "hk16",
+   "Name": "Now财经台",
+   "Group": "香港",
+   "Aliases": [
+    "Now财经"
+   ]
+  },
+  {
+   "ID": "hk17",
+   "Name": "凤凰中文台",
+   "Group": "香港",
+   "Aliases": [
+    "凤凰中文",
+    "凤凰卫视中文台",
+    "PhoenixChineseChannel.hk"
+   ]
+  },
+  {
+   "ID": "hk18",
+   "Name": "凤凰资讯台",
+   "Group": "香港",
+   "Aliases": [
+    "凤凰资讯",
+    "凤凰卫视资讯台",
+    "PhoenixInfoNewsChannel.hk"
+   ]
+  },
+  {
+   "ID": "hk19",
+   "Name": "凤凰香港台",
+   "Group": "香港",
+   "Aliases": [
+    "凤凰香港",
+    "凤凰卫视香港台"
+   ]
+  },
+  {
+   "ID": "hk20",
+   "Name": "凤凰电影台",
+   "Group": "香港",
+   "Aliases": [
+    "凤凰电影"
+   ]
+  },
+  {
+   "ID": "hk21",
+   "Name": "香港卫视",
+   "Group": "香港",
+   "Aliases": []
+  },
+  {
+   "ID": "hk22",
+   "Name": "TVB星河",
+   "Group": "香港",
+   "Aliases": [
+    "TVB星河台"
+   ]
+  },
+  {
+   "ID": "hk23",
+   "Name": "TVB经典台",
+   "Group": "香港",
+   "Aliases": [
+    "TVB经典"
+   ]
+  },
+  {
+   "ID": "hk24",
+   "Name": "TVB华丽翡翠台",
+   "Group": "香港",
+   "Aliases": [
+    "华丽翡翠台",
+    "GoldenJade.hk",
+    "黄金翡翠台"
+   ]
+  },
+  {
+   "ID": "hk25",
+   "Name": "TVB翡翠剧集台",
+   "Group": "香港",
+   "Aliases": [
+    "翡翠剧集台"
+   ]
+  },
+  {
+   "ID": "hk26",
+   "Name": "TVB功夫台",
+   "Group": "香港",
+   "Aliases": []
+  },
+  {
+   "ID": "hk27",
+   "Name": "TVB娱乐新闻台",
+   "Group": "香港",
+   "Aliases": []
+  },
+  {
+   "ID": "hk28",
+   "Name": "TVB亚洲剧台",
+   "Group": "香港",
+   "Aliases": []
+  },
+  {
+   "ID": "hk29",
+   "Name": "TVB粤语片台",
+   "Group": "香港",
+   "Aliases": []
+  },
+  {
+   "ID": "hk30",
+   "Name": "美亚电影台",
+   "Group": "香港",
+   "Aliases": [
+    "美亚电影",
+    "MeiAhMovieChannel.hk"
+   ]
+  },
+  {
+   "ID": "hk31",
+   "Name": "天映频道",
+   "Group": "香港",
+   "Aliases": [
+    "CelestialMovies.hk"
+   ]
+  },
+  {
+   "ID": "hk32",
+   "Name": "耀才财经台",
+   "Group": "香港",
+   "Aliases": [
+    "BSTV.hk"
+   ]
+  },
+  {
+   "ID": "hk33",
+   "Name": "星空卫视",
+   "Group": "香港",
+   "Aliases": []
+  },
+  {
+   "ID": "mo01",
+   "Name": "澳视澳门",
+   "Group": "澳门",
+   "Aliases": [
+    "澳视澳门台",
+    "澳门电视台",
+    "TDMOuMun.mo"
+   ]
+  },
+  {
+   "ID": "mo02",
+   "Name": "澳门葡文台",
+   "Group": "澳门",
+   "Aliases": [
+    "澳视葡文",
+    "CanalMacau.mo"
+   ]
+  },
+  {
+   "ID": "mo03",
+   "Name": "澳门卫视",
+   "Group": "澳门",
+   "Aliases": [
+    "澳视卫星",
+    "澳视卫星台",
+    "TDMMacauSatellite.mo",
+    "澳门卫星频道"
+   ]
+  },
+  {
+   "ID": "mo04",
+   "Name": "澳视体育",
+   "Group": "澳门",
+   "Aliases": [
+    "澳门体育",
+    "TDMSports.mo"
+   ]
+  },
+  {
+   "ID": "mo05",
+   "Name": "澳视资讯",
+   "Group": "澳门",
+   "Aliases": [
+    "澳门资讯",
+    "TDMInformation.mo"
+   ]
+  },
+  {
+   "ID": "mo06",
+   "Name": "澳视综艺",
+   "Group": "澳门",
+   "Aliases": [
+    "澳门综艺",
+    "TDMEntertainment.mo",
+    "澳门综艺高清"
+   ]
+  },
+  {
+   "ID": "mo07",
+   "Name": "澳门莲花台",
+   "Group": "澳门",
+   "Aliases": [
+    "莲花卫视",
+    "莲花台",
+    "澳门莲花",
+    "LotusTV.mo"
+   ]
+  },
+  {
+   "ID": "mo08",
+   "Name": "澳门立法会",
+   "Group": "澳门",
+   "Aliases": [
+    "立法会直播",
+    "立法會直播",
+    "立法会直播"
+   ]
+  },
+  {
+   "ID": "mo09",
+   "Name": "澳门有线电视",
+   "Group": "澳门",
+   "Aliases": []
+  },
+  {
+   "ID": "mo10",
+   "Name": "澳亚卫视",
+   "Group": "澳门",
+   "Aliases": []
+  },
+  {
+   "ID": "tw01",
+   "Name": "台视",
+   "Group": "台湾",
+   "Aliases": []
+  },
+  {
+   "ID": "tw02",
+   "Name": "台视新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "台视新闻"
+   ]
+  },
+  {
+   "ID": "tw03",
+   "Name": "台视综合台",
+   "Group": "台湾",
+   "Aliases": [
+    "台视综合"
+   ]
+  },
+  {
+   "ID": "tw04",
+   "Name": "台视财经台",
+   "Group": "台湾",
+   "Aliases": [
+    "台视财经"
+   ]
+  },
+  {
+   "ID": "tw05",
+   "Name": "中视",
+   "Group": "台湾",
+   "Aliases": []
+  },
+  {
+   "ID": "tw06",
+   "Name": "中视新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "中视新闻"
+   ]
+  },
+  {
+   "ID": "tw07",
+   "Name": "中视经典台",
+   "Group": "台湾",
+   "Aliases": [
+    "中视经典"
+   ]
+  },
+  {
+   "ID": "tw08",
+   "Name": "中视菁采台",
+   "Group": "台湾",
+   "Aliases": [
+    "中视菁采"
+   ]
+  },
+  {
+   "ID": "tw09",
+   "Name": "华视",
+   "Group": "台湾",
+   "Aliases": [
+    "CTS"
+   ]
+  },
+  {
+   "ID": "tw10",
+   "Name": "华视新闻资讯台",
+   "Group": "台湾",
+   "Aliases": [
+    "华视新闻",
+    "CTSNews",
+    "华视新闻资讯"
+   ]
+  },
+  {
+   "ID": "tw11",
+   "Name": "民视",
+   "Group": "台湾",
+   "Aliases": [
+    "FTV"
+   ]
+  },
+  {
+   "ID": "tw12",
+   "Name": "民视新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "民视新闻"
+   ]
+  },
+  {
+   "ID": "tw13",
+   "Name": "民视台湾台",
+   "Group": "台湾",
+   "Aliases": [
+    "FTVTaiwan",
+    "民视台湾"
+   ]
+  },
+  {
+   "ID": "tw14",
+   "Name": "民视第一台",
+   "Group": "台湾",
+   "Aliases": [
+    "FTVOne",
+    "民视第一"
+   ]
+  },
+  {
+   "ID": "tw15",
+   "Name": "民视影剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "民视影剧"
+   ]
+  },
+  {
+   "ID": "tw16",
+   "Name": "民视旅游台",
+   "Group": "台湾",
+   "Aliases": [
+    "民视旅游"
+   ]
+  },
+  {
+   "ID": "tw17",
+   "Name": "民视综艺台",
+   "Group": "台湾",
+   "Aliases": [
+    "民视综艺"
+   ]
+  },
+  {
+   "ID": "tw18",
+   "Name": "公视",
+   "Group": "台湾",
+   "Aliases": []
+  },
+  {
+   "ID": "tw19",
+   "Name": "公视台语台",
+   "Group": "台湾",
+   "Aliases": [
+    "公视台语"
+   ]
+  },
+  {
+   "ID": "tw20",
+   "Name": "公视戏剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "公视戏剧"
+   ]
+  },
+  {
+   "ID": "tw21",
+   "Name": "小公视",
+   "Group": "台湾",
+   "Aliases": []
+  },
+  {
+   "ID": "tw22",
+   "Name": "公视三台",
+   "Group": "台湾",
+   "Aliases": [
+    "PTS3",
+    "公视三",
+    "PTS3.tw",
+    "PTS3"
+   ]
+  },
+  {
+   "ID": "tw23",
+   "Name": "客家电视台",
+   "Group": "台湾",
+   "Aliases": [
+    "客家电视",
+    "HakkaTV.tw",
+    "客家电视"
+   ]
+  },
+  {
+   "ID": "tw24",
+   "Name": "原住民族电视台",
+   "Group": "台湾",
+   "Aliases": [
+    "TaiwanIndigenousTV",
+    "IndigenousTV",
+    "原住民族电视"
+   ]
+  },
+  {
+   "ID": "tw25",
+   "Name": "大爱电视",
+   "Group": "台湾",
+   "Aliases": [
+    "大爱一台",
+    "DaAi1"
+   ]
+  },
+  {
+   "ID": "tw26",
+   "Name": "大爱二台",
+   "Group": "台湾",
+   "Aliases": [
+    "DaAi2",
+    "大爱二"
+   ]
+  },
+  {
+   "ID": "tw27",
+   "Name": "好消息",
+   "Group": "台湾",
+   "Aliases": [
+    "GOODTVCH1综合台"
+   ]
+  },
+  {
+   "ID": "tw28",
+   "Name": "好消息2",
+   "Group": "台湾",
+   "Aliases": [
+    "GOODTVCH2真理台"
+   ]
+  },
+  {
+   "ID": "tw29",
+   "Name": "大立电视",
+   "Group": "台湾",
+   "Aliases": [
+    "DaliTV"
+   ]
+  },
+  {
+   "ID": "tw30",
+   "Name": "人间卫视",
+   "Group": "台湾",
+   "Aliases": [
+    "BeautifulLifeTV"
+   ]
+  },
+  {
+   "ID": "tw31",
+   "Name": "TVBS",
+   "Group": "台湾",
+   "Aliases": []
+  },
+  {
+   "ID": "tw32",
+   "Name": "TVBS新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "TVBSNews",
+    "TVBS新闻"
+   ]
+  },
+  {
+   "ID": "tw33",
+   "Name": "TVBS欢乐台",
+   "Group": "台湾",
+   "Aliases": [
+    "TVBS欢乐"
+   ]
+  },
+  {
+   "ID": "tw34",
+   "Name": "TVBS亚洲",
+   "Group": "台湾",
+   "Aliases": [
+    "TVBSAsia"
+   ]
+  },
+  {
+   "ID": "tw35",
+   "Name": "三立台湾台",
+   "Group": "台湾",
+   "Aliases": [
+    "三立台湾"
+   ]
+  },
+  {
+   "ID": "tw36",
+   "Name": "三立新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "SETNews",
+    "三立新闻"
+   ]
+  },
+  {
+   "ID": "tw37",
+   "Name": "三立综合台",
+   "Group": "台湾",
+   "Aliases": [
+    "三立综合"
+   ]
+  },
+  {
+   "ID": "tw38",
+   "Name": "三立戏剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "三立戏剧"
+   ]
+  },
+  {
+   "ID": "tw39",
+   "Name": "三立都会台",
+   "Group": "台湾",
+   "Aliases": [
+    "三立都会"
+   ]
+  },
+  {
+   "ID": "tw40",
+   "Name": "三立财经新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "三立iNEWS",
+    "三立财经新闻"
+   ]
+  },
+  {
+   "ID": "tw41",
+   "Name": "中天新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "中天新闻"
+   ]
+  },
+  {
+   "ID": "tw42",
+   "Name": "中天综合台",
+   "Group": "台湾",
+   "Aliases": [
+    "CTiVariety",
+    "中天综合"
+   ]
+  },
+  {
+   "ID": "tw43",
+   "Name": "中天娱乐台",
+   "Group": "台湾",
+   "Aliases": [
+    "中天娱乐"
+   ]
+  },
+  {
+   "ID": "tw44",
+   "Name": "中天亚洲台",
+   "Group": "台湾",
+   "Aliases": [
+    "中天亚洲"
+   ]
+  },
+  {
+   "ID": "tw45",
+   "Name": "东森新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "EBCNews",
+    "东森新闻"
+   ]
+  },
+  {
+   "ID": "tw46",
+   "Name": "东森财经新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "EBCFinancialNews",
+    "东森财经新闻"
+   ]
+  },
+  {
+   "ID": "tw47",
+   "Name": "东森综合台",
+   "Group": "台湾",
+   "Aliases": [
+    "东森综合"
+   ]
+  },
+  {
+   "ID": "tw48",
+   "Name": "东森电影台",
+   "Group": "台湾",
+   "Aliases": [
+    "东森电影"
+   ]
+  },
+  {
+   "ID": "tw49",
+   "Name": "东森洋片台",
+   "Group": "台湾",
+   "Aliases": [
+    "EBCForeignMovie",
+    "东森洋片"
+   ]
+  },
+  {
+   "ID": "tw50",
+   "Name": "东森戏剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "东森戏剧"
+   ]
+  },
+  {
+   "ID": "tw51",
+   "Name": "东森幼幼台",
+   "Group": "台湾",
+   "Aliases": [
+    "东森幼幼"
+   ]
+  },
+  {
+   "ID": "tw52",
+   "Name": "东森超视",
+   "Group": "台湾",
+   "Aliases": []
+  },
+  {
+   "ID": "tw53",
+   "Name": "年代新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "年代新闻"
+   ]
+  },
+  {
+   "ID": "tw54",
+   "Name": "壹新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "年代壹电视新闻台",
+    "壹新闻",
+    "NextTVNews.tw",
+    "壹电视新闻台"
+   ]
+  },
+  {
+   "ID": "tw55",
+   "Name": "非凡新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "非凡新闻"
+   ]
+  },
+  {
+   "ID": "tw56",
+   "Name": "非凡商业台",
+   "Group": "台湾",
+   "Aliases": [
+    "非凡商业"
+   ]
+  },
+  {
+   "ID": "tw57",
+   "Name": "镜新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "镜新闻"
+   ]
+  },
+  {
+   "ID": "tw58",
+   "Name": "寰宇新闻台",
+   "Group": "台湾",
+   "Aliases": [
+    "寰宇新闻"
+   ]
+  },
+  {
+   "ID": "tw59",
+   "Name": "寰宇财经台",
+   "Group": "台湾",
+   "Aliases": [
+    "寰宇财经"
+   ]
+  },
+  {
+   "ID": "tw60",
+   "Name": "八大娱乐台",
+   "Group": "台湾",
+   "Aliases": [
+    "八大娱乐"
+   ]
+  },
+  {
+   "ID": "tw61",
+   "Name": "八大第一台",
+   "Group": "台湾",
+   "Aliases": [
+    "八大第一"
+   ]
+  },
+  {
+   "ID": "tw62",
+   "Name": "八大戏剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "八大戏剧"
+   ]
+  },
+  {
+   "ID": "tw63",
+   "Name": "八大综合台",
+   "Group": "台湾",
+   "Aliases": [
+    "八大综合"
+   ]
+  },
+  {
+   "ID": "tw64",
+   "Name": "八大精彩台",
+   "Group": "台湾",
+   "Aliases": [
+    "八大精彩"
+   ]
+  },
+  {
+   "ID": "tw65",
+   "Name": "八大综艺台",
+   "Group": "台湾",
+   "Aliases": [
+    "八大综艺"
+   ]
+  },
+  {
+   "ID": "tw66",
+   "Name": "纬来体育台",
+   "Group": "台湾",
+   "Aliases": [
+    "纬来体育"
+   ]
+  },
+  {
+   "ID": "tw67",
+   "Name": "纬来综合台",
+   "Group": "台湾",
+   "Aliases": [
+    "纬来综合"
+   ]
+  },
+  {
+   "ID": "tw68",
+   "Name": "纬来电影台",
+   "Group": "台湾",
+   "Aliases": [
+    "纬来电影"
+   ]
+  },
+  {
+   "ID": "tw69",
+   "Name": "纬来日本台",
+   "Group": "台湾",
+   "Aliases": [
+    "纬来日本"
+   ]
+  },
+  {
+   "ID": "tw70",
+   "Name": "纬来戏剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "纬来戏剧"
+   ]
+  },
+  {
+   "ID": "tw71",
+   "Name": "纬来精彩台",
+   "Group": "台湾",
+   "Aliases": [
+    "纬来精彩"
+   ]
+  },
+  {
+   "ID": "tw72",
+   "Name": "纬来育乐台",
+   "Group": "台湾",
+   "Aliases": [
+    "纬来育乐"
+   ]
+  },
+  {
+   "ID": "tw73",
+   "Name": "龙华偶像台",
+   "Group": "台湾",
+   "Aliases": [
+    "龙华偶像"
+   ]
+  },
+  {
+   "ID": "tw74",
+   "Name": "龙华戏剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "龙华戏剧"
+   ]
+  },
+  {
+   "ID": "tw75",
+   "Name": "龙华电影台",
+   "Group": "台湾",
+   "Aliases": [
+    "龙华电影"
+   ]
+  },
+  {
+   "ID": "tw76",
+   "Name": "龙华洋片台",
+   "Group": "台湾",
+   "Aliases": [
+    "龙华洋片"
+   ]
+  },
+  {
+   "ID": "tw77",
+   "Name": "龙华经典台",
+   "Group": "台湾",
+   "Aliases": [
+    "龙华经典"
+   ]
+  },
+  {
+   "ID": "tw78",
+   "Name": "龙华日韩台",
+   "Group": "台湾",
+   "Aliases": [
+    "龙华日韩",
+    "龙华日韩"
+   ]
+  },
+  {
+   "ID": "tw79",
+   "Name": "龙祥时代",
+   "Group": "台湾",
+   "Aliases": [
+    "龙祥电影台"
+   ]
+  },
+  {
+   "ID": "tw80",
+   "Name": "靖天卡通台",
+   "Group": "台湾",
+   "Aliases": [
+    "靖天卡通"
+   ]
+  },
+  {
+   "ID": "tw81",
+   "Name": "靖天国际台",
+   "Group": "台湾",
+   "Aliases": [
+    "靖天国际"
+   ]
+  },
+  {
+   "ID": "tw82",
+   "Name": "靖天戏剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "靖天戏剧"
+   ]
+  },
+  {
+   "ID": "tw83",
+   "Name": "靖天日本台",
+   "Group": "台湾",
+   "Aliases": [
+    "靖天日本"
+   ]
+  },
+  {
+   "ID": "tw84",
+   "Name": "靖天映画台",
+   "Group": "台湾",
+   "Aliases": [
+    "靖天映画"
+   ]
+  },
+  {
+   "ID": "tw85",
+   "Name": "靖天电影台",
+   "Group": "台湾",
+   "Aliases": [
+    "靖天电影"
+   ]
+  },
+  {
+   "ID": "tw86",
+   "Name": "靖天综合台",
+   "Group": "台湾",
+   "Aliases": [
+    "靖天综合"
+   ]
+  },
+  {
+   "ID": "tw87",
+   "Name": "靖天育乐台",
+   "Group": "台湾",
+   "Aliases": [
+    "靖天育乐"
+   ]
+  },
+  {
+   "ID": "tw88",
+   "Name": "靖天资讯台",
+   "Group": "台湾",
+   "Aliases": [
+    "靖天资讯"
+   ]
+  },
+  {
+   "ID": "tw89",
+   "Name": "靖洋戏剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "靖洋戏剧"
+   ]
+  },
+  {
+   "ID": "tw90",
+   "Name": "爱尔达体育1台",
+   "Group": "台湾",
+   "Aliases": [
+    "爱尔达体育1"
+   ]
+  },
+  {
+   "ID": "tw91",
+   "Name": "爱尔达体育2台",
+   "Group": "台湾",
+   "Aliases": [
+    "爱尔达体育2"
+   ]
+  },
+  {
+   "ID": "tw92",
+   "Name": "爱尔达体育3台",
+   "Group": "台湾",
+   "Aliases": [
+    "爱尔达体育3"
+   ]
+  },
+  {
+   "ID": "tw93",
+   "Name": "爱尔达体育4台",
+   "Group": "台湾",
+   "Aliases": [
+    "爱尔达体育4"
+   ]
+  },
+  {
+   "ID": "tw94",
+   "Name": "爱尔达影剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "爱尔达影剧"
+   ]
+  },
+  {
+   "ID": "tw95",
+   "Name": "爱尔达综合台",
+   "Group": "台湾",
+   "Aliases": [
+    "爱尔达综合"
+   ]
+  },
+  {
+   "ID": "tw96",
+   "Name": "博斯无限台",
+   "Group": "台湾",
+   "Aliases": [
+    "博斯无限"
+   ]
+  },
+  {
+   "ID": "tw97",
+   "Name": "博斯网球台",
+   "Group": "台湾",
+   "Aliases": [
+    "博斯网球"
+   ]
+  },
+  {
+   "ID": "tw98",
+   "Name": "博斯运动一台",
+   "Group": "台湾",
+   "Aliases": [
+    "博斯运动一"
+   ]
+  },
+  {
+   "ID": "tw99",
+   "Name": "博斯运动二台",
+   "Group": "台湾",
+   "Aliases": [
+    "博斯运动二"
+   ]
+  },
+  {
+   "ID": "tw100",
+   "Name": "博斯高球一台",
+   "Group": "台湾",
+   "Aliases": [
+    "博斯高球一"
+   ]
+  },
+  {
+   "ID": "tw101",
+   "Name": "博斯高球二台",
+   "Group": "台湾",
+   "Aliases": [
+    "博斯高球二"
+   ]
+  },
+  {
+   "ID": "tw102",
+   "Name": "霹雳台湾台",
+   "Group": "台湾",
+   "Aliases": [
+    "霹雳台湾"
+   ]
+  },
+  {
+   "ID": "tw103",
+   "Name": "好莱坞电影台",
+   "Group": "台湾",
+   "Aliases": [
+    "好莱坞电影"
+   ]
+  },
+  {
+   "ID": "tw104",
+   "Name": "AXNTaiwan",
+   "Group": "台湾",
+   "Aliases": []
+  },
+  {
+   "ID": "tw105",
+   "Name": "卫视电影台",
+   "Group": "台湾",
+   "Aliases": [
+    "卫视电影"
+   ]
+  },
+  {
+   "ID": "tw106",
+   "Name": "亚洲旅游台",
+   "Group": "台湾",
+   "Aliases": [
+    "亚洲旅游"
+   ]
+  },
+  {
+   "ID": "tw107",
+   "Name": "亚洲美食",
+   "Group": "台湾",
+   "Aliases": []
+  },
+  {
+   "ID": "tw108",
+   "Name": "TLC旅游生活",
+   "Group": "台湾",
+   "Aliases": [
+    "TLC.tw"
+   ]
+  },
+  {
+   "ID": "tw109",
+   "Name": "华艺综合",
+   "Group": "台湾",
+   "Aliases": []
+  },
+  {
+   "ID": "tw110",
+   "Name": "美食星球",
+   "Group": "台湾",
+   "Aliases": []
+  },
+  {
+   "ID": "tw111",
+   "Name": "EYE戏剧台",
+   "Group": "台湾",
+   "Aliases": [
+    "EYE戏剧"
+   ]
+  },
+  {
+   "ID": "tw112",
+   "Name": "EYE旅游台",
+   "Group": "台湾",
+   "Aliases": [
+    "EYE旅游"
+   ]
+  }
+ ],
+ "Feeds": [
+  {
+   "Name": "CCSH",
+   "URL": "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u"
+  },
+  {
+   "Name": "IHKHK",
+   "URL": "https://raw.githubusercontent.com/IHKHK/hk-iptv/main/hk_live.m3u"
+  },
+  {
+   "Name": "Fanmingming",
+   "URL": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"
+  },
+  {
+   "Name": "Guovin",
+   "URL": "https://raw.githubusercontent.com/Guovin/TV/gd/output/result.m3u"
+  },
+  {
+   "Name": "CS3306",
+   "URL": "https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u"
+  },
+  {
+   "Name": "Reysc",
+   "URL": "https://raw.githubusercontent.com/reysc/M3U8/master/ntPlayer_ALL.txt"
+  },
+  {
+   "Name": "Judy",
+   "URL": "https://raw.githubusercontent.com/judy-gotv/iptv/main/smart.m3u"
+  },
+  {
+   "Name": "Guardian",
+   "URL": "https://raw.githubusercontent.com/liang272/iptv-guardian/main/custom.m3u"
+  },
+  {
+   "Name": "IPTV.org CN",
+   "URL": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u"
+  },
+  {
+   "Name": "IPTV.org HK",
+   "URL": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u"
+  },
+  {
+   "Name": "IPTV.org MO",
+   "URL": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mo.m3u"
+  },
+  {
+   "Name": "IPTV.org TW",
+   "URL": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u"
+  }
+ ],
+ "EPG": [
+  "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml.gz",
+  "https://epg.pw/xmltv/epg_CN.xml.gz",
+  "https://epg.pw/xmltv/epg_HK.xml.gz",
+  "https://epg.pw/xmltv/epg_TW.xml.gz"
+ ]
+}

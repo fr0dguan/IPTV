@@ -1,0 +1,337 @@
+[
+  {
+    "Name": "CCTV-4 Asia",
+    "Target": "cctv4",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV-5 体育频道",
+    "Target": "cctv5",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV文化精品",
+    "Target": "more05",
+    "Auto": true
+  },
+  {
+    "Name": "文化精品",
+    "Target": "more05",
+    "Auto": false
+  },
+  {
+    "Name": "CCTV-Culture of Quality SD",
+    "Target": "more05",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV-World Geography SD",
+    "Target": "more06",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV-Weapon & Technology",
+    "Target": "more07",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV-Storm Music",
+    "Target": "more08",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV-Storm Football",
+    "Target": "more09",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV-Golf & Tennis",
+    "Target": "more12",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV-Nostalgia Theater",
+    "Target": "more13",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV-The First Theater",
+    "Target": "more14",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV-Women's Fashion SD",
+    "Target": "more15",
+    "Auto": true
+  },
+  {
+    "Name": "CCTV-Health",
+    "Target": "more16",
+    "Auto": false
+  },
+  {
+    "Name": "CND Film Discovery Channel",
+    "Target": "more18",
+    "Auto": false
+  },
+  {
+    "Name": "CGTN French",
+    "Target": "more21",
+    "Auto": true
+  },
+  {
+    "Name": "CGTN France",
+    "Target": "more21",
+    "Auto": false
+  },
+  {
+    "Name": "CGTN Spanish",
+    "Target": "more22",
+    "Auto": true
+  },
+  {
+    "Name": "CGTN西班牙语",
+    "Target": "more22",
+    "Auto": true
+  },
+  {
+    "Name": "CGTN Español",
+    "Target": "more22",
+    "Auto": true
+  },
+  {
+    "Name": "CGTN Russian",
+    "Target": "more23",
+    "Auto": true
+  },
+  {
+    "Name": "CGTN Arabic",
+    "Target": "more24",
+    "Auto": true
+  },
+  {
+    "Name": "CGTN阿拉伯语",
+    "Target": "more24",
+    "Auto": true
+  },
+  {
+    "Name": "北京卫视BTV-1",
+    "Target": "ws01",
+    "Auto": true
+  },
+  {
+    "Name": "BRTV 北京卫视",
+    "Target": "ws01",
+    "Auto": true
+  },
+  {
+    "Name": "Hunan TV",
+    "Target": "ws03",
+    "Auto": true
+  },
+  {
+    "Name": "龙江卫视",
+    "Target": "ws12",
+    "Auto": false
+  },
+  {
+    "Name": "黑龙卫视",
+    "Target": "ws12",
+    "Auto": false
+  },
+  {
+    "Name": "Hebei TV",
+    "Target": "ws18",
+    "Auto": true
+  },
+  {
+    "Name": "Qinghai TV",
+    "Target": "ws28",
+    "Auto": true
+  },
+  {
+    "Name": "宁夏卫视超清",
+    "Target": "ws29",
+    "Auto": true
+  },
+  {
+    "Name": "福建海峡卫视",
+    "Target": "ws37",
+    "Auto": true
+  },
+  {
+    "Name": "四川康巴卫视",
+    "Target": "ws40",
+    "Auto": true
+  },
+  {
+    "Name": "青海安多卫视",
+    "Target": "ws41",
+    "Auto": true
+  },
+  {
+    "Name": "吉林延边卫视",
+    "Target": "ws42",
+    "Auto": false
+  },
+  {
+    "Name": "中国教育-1",
+    "Target": "ws53",
+    "Auto": true
+  },
+  {
+    "Name": "中国教育2",
+    "Target": "ws54",
+    "Auto": true
+  },
+  {
+    "Name": "中国教育3",
+    "Target": "ws55",
+    "Auto": true
+  },
+  {
+    "Name": "中国教育-4",
+    "Target": "ws56",
+    "Auto": true
+  },
+  {
+    "Name": "Celestial Movies HD",
+    "Target": "hk31",
+    "Auto": false
+  },
+  {
+    "Name": "耀才财经",
+    "Target": "hk32",
+    "Auto": true
+  },
+  {
+    "Name": "澳门葡语",
+    "Target": "mo02",
+    "Auto": true
+  },
+  {
+    "Name": "澳视葡语",
+    "Target": "mo02",
+    "Auto": true
+  },
+  {
+    "Name": "澳门卫星",
+    "Target": "mo03",
+    "Auto": true
+  },
+  {
+    "Name": "澳门信息",
+    "Target": "mo05",
+    "Auto": true
+  },
+  {
+    "Name": "华视新闻信息",
+    "Target": "tw10",
+    "Auto": false
+  },
+  {
+    "Name": "大爱1",
+    "Target": "tw25",
+    "Auto": false
+  },
+  {
+    "Name": "大爱",
+    "Target": "tw25",
+    "Auto": false
+  },
+  {
+    "Name": "大爱2",
+    "Target": "tw26",
+    "Auto": true
+  },
+  {
+    "Name": "好消息1",
+    "Target": "tw27",
+    "Auto": false
+  },
+  {
+    "Name": "好消息综合台",
+    "Target": "tw27",
+    "Auto": false
+  },
+  {
+    "Name": "三立Live新闻",
+    "Target": "tw36",
+    "Auto": false
+  },
+  {
+    "Name": "东森财经",
+    "Target": "tw46",
+    "Auto": false
+  },
+  {
+    "Name": "龙祥电影",
+    "Target": "tw79",
+    "Auto": false
+  },
+  {
+    "Name": "博斯运动1",
+    "Target": "tw98",
+    "Auto": true
+  },
+  {
+    "Name": "博斯运动II",
+    "Target": "tw99",
+    "Auto": true
+  },
+  {
+    "Name": "博斯高球I",
+    "Target": "tw100",
+    "Auto": true
+  },
+  {
+    "Name": "Asia Travel",
+    "Target": "tw106",
+    "Auto": false
+  },
+  {
+    "Name": "澳门Macau",
+    "Target": "mo03",
+    "Auto": false
+  },
+  {
+    "Name": "澳门有线 CH3",
+    "Target": "mo03",
+    "Auto": false
+  },
+  {
+    "Name": "澳门有线 CH1",
+    "Target": "mo01",
+    "Auto": false
+  },
+  {
+    "Name": "澳门有线 CH2",
+    "Target": "mo02",
+    "Auto": false
+  },
+  {
+    "Name": "TVB 星河台 Xing He",
+    "Target": "hk22",
+    "Auto": false
+  },
+  {
+    "Name": "TVB Classic",
+    "Target": "hk23",
+    "Auto": false
+  },
+  {
+    "Name": "AFC 亚洲旅游台",
+    "Target": "tw106",
+    "Auto": false
+  },
+  {
+    "Name": "Nei Monggol TV",
+    "Target": "ws30",
+    "Auto": false
+  },
+  {
+    "Name": "炫动卡通",
+    "Target": "ws50",
+    "Auto": false
+  }
+]

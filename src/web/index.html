@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>云台 · IPTV 频道管理</title><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=1.5.2">
+<script src="/hls.js" defer></script>
+<script src="/app.js?v=1.5.2" defer></script>
+<script src="/features.js?v=1.5.2" defer></script>
+<script src="/catalog.js?v=1.5.2" defer></script>
+<script src="/library.js?v=1.5.2" defer></script>
+<script src="/tasks.js?v=1.5.2" defer></script>
+<script src="/activity.js?v=1.5.2" defer></script>
+<script src="/duplicates.js?v=1.5.2" defer></script>
+</head>
+<body>
+<section id="login" hidden><form id="auth"><img src="/mark.svg" width="60" alt=""><h1>云台 IPTV</h1><p>家庭电视管理后台 · <span id="version">v1.5.2</span></p><label for="pass">管理密码</label><input type="password" id="pass" placeholder="输入安装时设置的密码" autocomplete="current-password" required><button class="primary">登录</button><p id="err"></p></form></section>
+<div id="shell" hidden>
+<aside><div class="brand"><img src="/mark.svg" alt="" width="37"><strong>云台 <b>IPTV</b></strong></div><nav id="nav"></nav><div id="account"><div id="task"></div><div id="health"></div><button data-act="logout"><i data-i="logout"></i>退出登录</button></div></aside>
+<main><header><div><h1 id="heading">频道库</h1><p id="subtitle"></p></div><div id="actions" class="actions"></div></header><div id="page"></div></main></div><dialog id="drawer"><div id="detail"></div></dialog><dialog id="modal"><div id="export"></div></dialog><div role="status" id="toast" hidden></div></body></html>

@@ -1,0 +1,12 @@
+#!/bin/bash
+set -eu
+umask 077
+: "${TRIM_APPDEST:?}" "${TRIM_PKGVAR:?}"
+if [ -z "${wizard_admin_password:-}" ]; then
+    if [ -s "$TRIM_PKGVAR/credential.json" ]; then exit 0; fi
+    echo "未收到管理密码，请重新填写安装向导。" > "${TRIM_TEMP_LOGFILE:-/dev/stderr}"
+    exit 1
+fi
+password="$wizard_admin_password"
+unset wizard_admin_password
+printf '%s' "$password" | "$TRIM_APPDEST/server/laniptv" -data "$TRIM_PKGVAR" -set-password

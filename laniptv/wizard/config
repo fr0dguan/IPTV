@@ -1,0 +1,1 @@
+[{"stepTitle":"重设管理密码","items":[{"type":"password","field":"wizard_admin_password","label":"新的后台密码","rules":[{"required":true,"message":"请输入新密码"},{"pattern":"^.{8,32}$","message":"请输入 8–32 位密码"}]},{"type":"tips","helpText":"保存后重启应用可使所有旧会话失效。频道列表、勾选和更新设置不变。"}]}]
