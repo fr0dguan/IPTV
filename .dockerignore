@@ -1,0 +1,11 @@
+**
+!src/
+!src/*.go
+!src/go.mod
+!src/web/
+!src/web/**
+!src/assets/
+!src/assets/**
+src/*_test.go
+**/.DS_Store
+**/._*

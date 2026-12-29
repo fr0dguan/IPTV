@@ -13,6 +13,7 @@ import (
 	"log"
 	"net"
 	"net/http"
+	"net/url"
 	"os"
 	"os/signal"
 	"path/filepath"
@@ -36,7 +37,7 @@ func derive(pass, salt string) []byte {
 	b, _ := pbkdf2.Key(sha256.New, pass, []byte(salt), 310000, 32)
 	return b
 }
-func writePassword(p string) error {
+func writePassword(dir, p string) error {
 	if len(p) < 8 || len(p) > 128 {
 		return fmt.Errorf("密码需 8–128 字节")
 	}
@@ -44,12 +45,14 @@ func writePassword(p string) error {
 	return atomic(filepath.Join(dir, "credential.json"), Credential{salt, derive(p, salt)})
 }
 func main() {
-	var setpass, offline, makeSeed, guideCheck bool
+	var setpass, offline, makeSeed, guideCheck, docker bool
+	flag.BoolVar(&docker, "docker", false, "enable container configuration and first-run setup")
 	flag.StringVar(&dir, "data", "./data", "data directory")
 	flag.StringVar(&port, "port", "18787", "HTTP port")
 	flag.BoolVar(&localOnly, "local", false, "bind loopback for testing")
 	flag.BoolVar(&offline, "manual", false, "do not start scheduler")
 	flag.BoolVar(&setpass, "set-password", false, "read admin password from stdin")
+	flag.BoolVar(&guideCheck, "check-epg", false, "validate EPG test fixtures")
 	flag.BoolVar(&makeSeed, "build-seed", false, "build offline catalog")
 	flag.BoolVar(&guideCheck, "check-epg", false, "validate EPG test fixtures")
 	flag.Parse()
@@ -69,15 +72,34 @@ func main() {
 		if e != nil {
 			log.Fatal(e)
 		}
-		if e = writePassword(strings.TrimRight(string(b), "\n\r")); e != nil {
+		if e = writePassword(dir, strings.TrimRight(string(b), "\n\r")); e != nil {
 			log.Fatal(e)
 		}
 		return
 	}
+	var advertised, setup string
+	if docker {
+		var err error
+		advertised, err = dockerBase(os.Getenv("BASE_URL"))
+		if err != nil {
+			log.Fatal(err)
+		}
+		if advertised != "" {
+			u, _ := url.Parse(advertised)
+			dockerHostIP = u.Hostname()
+		}
+	}
 	if _, e := os.Stat(filepath.Join(dir, "credential.json")); e != nil {
-		log.Fatal("请先在飞牛应用设置中设置管理密码")
+		if !docker {
+			log.Fatal("请先在飞牛应用设置中设置管理密码")
+		}
+		if !os.IsNotExist(e) {
+			log.Fatal(e)
+		}
+		setup = random()[:24]
 	}
 	s := openService(dir)
+	s.advertisedBase, s.setupCode = advertised, setup
 	addr := "0.0.0.0:" + port
 	if localOnly {
 		addr = "127.0.0.1:" + port
@@ -86,6 +108,9 @@ func main() {
 	listener, e := net.Listen("tcp4", addr)
 	if e != nil {
 		log.Fatal(e)
+	}
+	if setup != "" {
+		log.Printf("云台TV 首次设置初始化码 / Setup code: %s", setup)
 	}
 	if !offline {
 		go s.scheduler()
@@ -123,7 +148,10 @@ func addresses() []string {
 	}
 	return ips
 }
-func baseURL(r *http.Request, override string) string {
+func (s *Service) baseURL(r *http.Request, override string) string {
+	if s.advertisedBase != "" {
+		return s.advertisedBase
+	}
 	ips := addresses()
 	addr := override
 	if !slices.Contains(ips, addr) {
@@ -189,9 +217,20 @@ func (s *Service) api(w http.ResponseWriter, r *http.Request) {
 			fail(w, 429, "请在一分钟后重试")
 			return
 		}
-		var in struct{ Password string }
+		var in struct{ Password, SetupCode string }
 		var cr Credential
-		if json.NewDecoder(r.Body).Decode(&in) != nil || !load(filepath.Join(s.data, "credential.json"), &cr) || subtle.ConstantTimeCompare(derive(in.Password, cr.Salt), cr.Hash) != 1 {
+		if json.NewDecoder(r.Body).Decode(&in) != nil {
+			fail(w, 400, "无效输入")
+			return
+		}
+		if s.setupCode != "" {
+			if err := s.initializePassword(in.SetupCode, in.Password); err != nil {
+				attempts[ip] = append(attempts[ip], now())
+				fail(w, 400, err.Error())
+				return
+			}
+		}
+		if !load(filepath.Join(s.data, "credential.json"), &cr) || subtle.ConstantTimeCompare(derive(in.Password, cr.Salt), cr.Hash) != 1 {
 			attempts[ip] = append(attempts[ip], now())
 			fail(w, 401, "管理密码不正确")
 			return
@@ -215,6 +254,16 @@ func (s *Service) api(w http.ResponseWriter, r *http.Request) {
 	ok := e == nil && s.sessions[c.Value] > now()
 	s.RUnlock()
 	if !ok {
+		if op == "state" {
+			loginLock.Lock()
+			setup := s.setupCode != ""
+			loginLock.Unlock()
+			if setup {
+				w.WriteHeader(http.StatusUnauthorized)
+				send(w, map[string]any{"setup": true, "error": "请登录"})
+				return
+			}
+		}
 		fail(w, 401, "请登录")
 		return
 	}

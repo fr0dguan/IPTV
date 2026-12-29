@@ -18,7 +18,7 @@ import (
 func TestUpgradeLibraries(t *testing.T) {
 	d := t.TempDir()
 	dir = d
-	if e := writePassword("temporary-migration"); e != nil {
+	if e := writePassword(dir, "temporary-migration"); e != nil {
 		t.Fatal(e)
 	}
 	cred, _ := os.ReadFile(filepath.Join(d, "credential.json"))

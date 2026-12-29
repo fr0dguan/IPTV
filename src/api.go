@@ -127,8 +127,11 @@ func (s *Service) summary(w http.ResponseWriter, r *http.Request) {
 		}
 		states[l.ID] = m
 	}
-	obj := map[string]any{"Channels": rows, "Libraries": libraries, "States": states, "Default": s.Default, "Job": s.Job, "Settings": clone(s.Settings), "Inputs": slices.Clone(s.Inputs), "Stats": stats, "Policy": s.Policy, "Pending": s.Pending, "PendingError": s.PendingError, "Builtins": builtins(), "Defaults": defaults(), "Groups": groups, "Types": genres, "Logs": slices.Clone(s.Logs[:min(len(s.Logs), 500)]), "LastFull": s.LastFull, "Decoder": ff != "", "IPs": addresses(), "Base": baseURL(r, s.Settings.LAN), "Stamp": stamp}
+	obj := map[string]any{"Channels": rows, "Libraries": libraries, "States": states, "Default": s.Default, "Job": s.Job, "Settings": clone(s.Settings), "Inputs": slices.Clone(s.Inputs), "Stats": stats, "Policy": s.Policy, "Pending": s.Pending, "PendingError": s.PendingError, "Builtins": builtins(), "Defaults": defaults(), "Groups": groups, "Types": genres, "Logs": slices.Clone(s.Logs[:min(len(s.Logs), 500)]), "LastFull": s.LastFull, "Decoder": ff != "", "IPs": addresses(), "Base": s.baseURL(r, s.Settings.LAN), "Stamp": stamp}
 	s.RUnlock()
+	if s.advertisedBase != "" {
+		obj["FixedBase"] = true
+	}
 	if strings.Contains(r.Header.Get("Accept-Encoding"), "gzip") {
 		w.Header().Set("Content-Type", "application/json; charset=utf-8")
 		w.Header().Set("Content-Encoding", "gzip")

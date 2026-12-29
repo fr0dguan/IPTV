@@ -65,15 +65,17 @@ type Job struct {
 	Running           bool
 }
 type Service struct {
-	reverse       map[string]string
-	protected     map[string]bool
-	oldIDs        map[string][]string
-	guideSlotBusy bool
-	monitor       Monitor
-	logoSources   map[string][]string
-	guideOwner    map[string]string
-	guideKeys     map[string]string
-	marks         markStore
+	advertisedBase string
+	setupCode      string // guarded by loginLock
+	reverse        map[string]string
+	protected      map[string]bool
+	oldIDs         map[string][]string
+	guideSlotBusy  bool
+	monitor        Monitor
+	logoSources    map[string][]string
+	guideOwner     map[string]string
+	guideKeys      map[string]string
+	marks          markStore
 
 	raw                    map[string][]Raw
 	guides                 map[string]map[string][]Show

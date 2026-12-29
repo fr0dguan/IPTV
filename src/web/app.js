@@ -19,7 +19,9 @@ async function api(name,body,retry=true){
   return api(name,body,false)
  }
  if(!res.ok){
- if(res.status===401){$('shell').hidden=true;$('login').hidden=false;document.querySelectorAll('dialog[open]').forEach(x=>x.close());data=null}
+ if(res.status===401){
+ if(name==='state')showSetup(!!d.setup)
+ $('shell').hidden=true;$('login').hidden=false;document.querySelectorAll('dialog[open]').forEach(x=>x.close());data=null}
  throw Error(d.error||'请求失败')
  }return d
 }
@@ -197,7 +199,7 @@ function exportDialog(id){if(id)return subscribe(id)
  <div class="formgrid" id="exopts">
  ${field('格式',select('format',{m3u:'M3U · 推荐',txt:'TXT'}))}
  ${field('导出范围',select('scope',{all:'全部频道',good:'仅可用',usable:'可用 + 偏慢'},'all'))}
- ${field('局域网地址',select('ipAddr',data.IPs,data.Settings.LAN||data.Base.split('/')[2]?.split(':')[0]))}
+ ${data.FixedBase?field('局域网地址',esc(data.Base)):field('局域网地址',select('ipAddr',data.IPs,data.Settings.LAN||data.Base.split('/')[2]?.split(':')[0]))}
  ${field('频道顺序',select('order',{original:'原有顺序',group:'按分组',name:'按名称'}))}
  ${field('视频传输方式',select('transport',transports))}
  ${field('每频道最多输出线路',select('lineLimit',{0:'全部',...Object.fromEntries(Array.from({length:10},(_,i)=>[i+1,i+1+' 条']))},0))}
@@ -443,6 +445,7 @@ function preferences(){
  case '自动更新':
  body=planEditor(p)+sub(toggle('Startup','启动服务时全量更新'))+protection(p);break
  case '订阅与网络':
+ if(data.FixedBase){body='<p>当前播放地址为 <b>'+esc(data.Base)+'</b>。如需更改，请修改容器的 BASE_URL 并重新创建容器，然后在电视上更新订阅。</p>';break}
  body=grid(choose('LAN','默认 NAS 播放地址',{'':'自动选择',...Object.fromEntries(data.IPs.map(x=>[x,x]))}))+'<p>多网卡时选择电视能访问的 NAS 地址。改变主机后需在电视更新订阅。所有频道库共用此地址。</p>';break
  case '检测参数':
  body='<h3>检测模式</h3>'+optionsBar('pProfile',{省资源:'省资源',均衡:'均衡',深度:'深度'},p.Profile,{
@@ -607,7 +610,31 @@ document.addEventListener('click',async e=>{
 document.addEventListener('dragstart',e=>{dragID=e.target.closest('[data-move]')?.dataset.move;if(dragID)e.dataTransfer.setData('text/plain',dragID)})
 document.addEventListener('dragover',e=>{if(e.target.closest('[data-move]'))e.preventDefault()})
 document.addEventListener('drop',e=>{let id=e.target.closest('[data-move]')?.dataset.move;if(id&&dragID){e.preventDefault();Promise.resolve(moveItem(dragID,active().Items.findIndex(x=>x.ID===id))).catch(e=>toast(e.message));dragID=''}})
-$('auth').onsubmit=async e=>{e.preventDefault();$('err').textContent='';try{await api('login',{Password:val('pass')});$('pass').value='';await sync();await activity()}catch(err){$('err').textContent=err.message}}
+function showSetup(enabled){
+ $('setupFields').hidden=$('confirmFields').hidden=!enabled
+ $('setupCode').required=$('confirmPass').required=enabled
+ $('pass').autocomplete=enabled?'new-password':'current-password'
+ $('pass').placeholder=enabled?'设置管理密码（8–128 字节）':'输入安装时设置的密码'
+ $('loginButton').textContent=enabled?'设置密码并登录':'登录'
+}
+$('auth').onsubmit=async e=>{
+ e.preventDefault()
+ const body={Password:val('pass')}
+ if(!$('setupFields').hidden){
+  if(body.Password!==val('confirmPass')){$('err').textContent='两次输入的密码不一致';return}
+  body.SetupCode=val('setupCode').trim()
+ }
+ $('err').textContent=''
+ $('loginButton').disabled=true
+ try{
+  await api('login',body)
+  $('auth').reset()
+  showSetup(false)
+  await sync()
+  await activity()
+ }catch(err){$('err').textContent=err.message}
+ finally{$('loginButton').disabled=false}
+}
 document.addEventListener('DOMContentLoaded',()=>sync().then(activity).catch(e=>{$('login').hidden=false;if(e.message!=='请登录')$('err').textContent=e.message}))
 
 let lastPoll=0

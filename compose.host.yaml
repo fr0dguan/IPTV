@@ -1,0 +1,11 @@
+services:
+  yuntaitv:
+    build: .
+    image: yuntaitv:local
+    restart: unless-stopped
+    network_mode: host
+    command: ["-port", "${TV_PORT:-18787}"]
+    volumes:
+      - tv-data:/data
+volumes:
+  tv-data:

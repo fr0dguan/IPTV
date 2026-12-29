@@ -108,7 +108,7 @@ func (s *Service) output(w http.ResponseWriter, r *http.Request, l Library, form
 	if addr == "" {
 		addr = s.Settings.LAN
 	}
-	base := baseURL(r, addr)
+	base := s.baseURL(r, addr)
 	if base == "" {
 		http.Error(w, "No LAN IPv4", 503)
 		return

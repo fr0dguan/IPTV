@@ -82,7 +82,7 @@ func TestGuide(t *testing.T) {
 func TestSelection(t *testing.T) {
 	dir = t.TempDir()
 	s := openService(dir)
-	if e := writePassword("mock-test-only"); e != nil {
+	if e := writePassword(dir, "mock-test-only"); e != nil {
 		t.Fatal(e)
 	}
 	h := s.handler()

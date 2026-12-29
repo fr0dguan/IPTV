@@ -1,0 +1,13 @@
+services:
+  yuntaitv:
+    build: .
+    image: yuntaitv:local
+    restart: unless-stopped
+    ports:
+      - "${LAN_IP:?Set LAN_IP in .env}:${TV_PORT:-18787}:18787"
+    environment:
+      BASE_URL: "http://${LAN_IP:?Set LAN_IP in .env}:${TV_PORT:-18787}"
+    volumes:
+      - tv-data:/data
+volumes:
+  tv-data:

@@ -394,7 +394,7 @@ func endpoint(v string) bool {
 	h, p, e := net.SplitHostPort(v)
 	n, err := strconv.Atoi(p)
 	ip := net.ParseIP(h)
-	return e == nil && err == nil && n > 0 && n <= 65535 && ip != nil && ip.IsPrivate() && !slices.Contains(addresses(), h)
+	return e == nil && err == nil && n > 0 && n <= 65535 && ip != nil && ip.IsPrivate() && h != dockerHostIP && !slices.Contains(addresses(), h)
 }
 func trusted(v, target string) bool {
 	if target == "" || !endpoint(target) || len(v) > 3000 || strings.ContainsAny(v, "\r\n\t |\\\"") {

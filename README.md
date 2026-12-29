@@ -1,4 +1,101 @@
-# 云台 IPTV 1.5.2 ｜ 飞牛升级与使用
+# 云台 IPTV 1.5.2
+
+管理家庭局域网的 IPTV 频道，定时检测线路，按频道库生成 M3U、TXT 和 XMLTV 订阅。支持 NAS 代理和播放器直连。仅在可信局域网使用，请勿将免登录的订阅和播放接口暴露到公网。
+
+| 部署方式 | 适用场景 | 访问端口 |
+| --- | --- | --- |
+| [飞牛原生应用](#fnos) | 在飞牛应用中心安装 FPK，从桌面启动 | 18787 |
+| [Docker Compose · Bridge](#bridge) | 推荐。指定 NAS 地址，可与原生版并存 | 示例为 18788 |
+| [Docker Compose · Host](#host) | Linux NAS 直接使用主机网卡 | 默认 18787，可调整 |
+
+<a id="fnos"></a>
+## 飞牛原生应用
+
+按 NAS 的处理器架构下载 1.5.2 安装包。Intel 或 AMD 64 位选择 [AMD64 安装包](https://github.com/fr0dguan/IPTV/releases/download/v1.5.2/LanIPTV-1.5.2-amd64.fpk)，64 位 ARM 选择 [ARM64 安装包](https://github.com/fr0dguan/IPTV/releases/download/v1.5.2/LanIPTV-1.5.2-arm64.fpk)。也可查看 [Release 说明](https://github.com/fr0dguan/IPTV/releases/tag/v1.5.2)。
+
+在飞牛应用中心选择「手动安装」，按向导设置管理密码，再从桌面打开应用。升级前请完整备份应用数据。原生版与 Docker 版并存时，请使用不同端口和独立的数据目录。
+
+## Docker 部署准备
+
+两种 Compose 配置任选一种，支持 Linux AMD64 和 ARM64，镜像包含 FFmpeg。首次启动会从源码构建，需要联网下载基础镜像和系统软件包。请在已安装 Docker 和 Compose v2 的 NAS 上获取本项目源码。
+
+```sh
+git clone https://github.com/fr0dguan/IPTV.git
+cd IPTV
+```
+
+也可以从 GitHub 的 **Code → Download ZIP** 下载并解压。以下命令均在含有 `Dockerfile` 和 `src/` 的项目根目录执行。仓库已附完整配置，无需重复创建文件。私有仓库需要有读取权限的 GitHub 账号。
+
+<a id="bridge"></a>
+## Docker Compose · Bridge
+
+在项目根目录创建 `.env`，将 `LAN_IP` 改为电视能访问的 NAS 私有 IPv4 地址。端口须未被占用。
+
+```dotenv
+LAN_IP=192.168.1.100
+TV_PORT=18788
+```
+
+完整的 [compose.yaml](compose.yaml) 如下。端口映射和订阅中的播放、台标、节目单地址共用这两个变量。
+
+```yaml
+services:
+  yuntaitv:
+    build: .
+    image: yuntaitv:local
+    restart: unless-stopped
+    ports:
+      - "${LAN_IP:?Set LAN_IP in .env}:${TV_PORT:-18787}:18787"
+    environment:
+      BASE_URL: "http://${LAN_IP:?Set LAN_IP in .env}:${TV_PORT:-18787}"
+    volumes:
+      - tv-data:/data
+volumes:
+  tv-data:
+```
+
+```sh
+docker compose up -d --build
+docker compose logs --tail=30 yuntaitv
+```
+
+按示例访问 `http://192.168.1.100:18788`。更改地址或端口后，重新执行 `docker compose up -d` 并在电视上刷新订阅。
+
+<a id="host"></a>
+## Docker Compose · Host
+
+Linux 主机可直接使用 [compose.host.yaml](compose.host.yaml)。无需设置 `LAN_IP`。默认监听所有 IPv4 网卡的 18787 端口，若已设置 `.env` 中的 `TV_PORT` 则使用该端口。
+
+```yaml
+services:
+  yuntaitv:
+    build: .
+    image: yuntaitv:local
+    restart: unless-stopped
+    network_mode: host
+    command: ["-port", "${TV_PORT:-18787}"]
+    volumes:
+      - tv-data:/data
+volumes:
+  tv-data:
+```
+
+```sh
+docker compose -f compose.host.yaml up -d --build
+docker compose -f compose.host.yaml logs --tail=30 yuntaitv
+```
+
+浏览器访问 NAS 的局域网 IP 和实际端口。多网卡时在「设置中心 → 订阅与网络」选择电视能访问的网卡。
+
+## Docker 首次登录与数据保留
+
+1. 在最近一次启动日志中找到 `Setup code`，在网页输入初始化码并设置管理密码。首次设密成功后该码失效。
+2. 登录后在「直播源」检查或导入有权使用的清单。运行检测，在「我的频道 → 订阅与下载」复制订阅地址到播放器。
+3. 命名卷 `tv-data` 挂载至 `/data`。升级前停止服务并备份整个数据卷。切换网络模式时保持项目名不变，避免两个实例同时写入同一份数据。不要运行 `down -v`，它会删除数据卷。
+
+[查看 Docker 升级、备份、迁移、密码重置和双架构构建说明](DOCKER.md)
+
+---
 
 ## 从 1.1–1.5.1 升级到 1.5.2
 
